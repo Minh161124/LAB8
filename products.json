@@ -1,0 +1,14 @@
+[
+    {
+        "MaSP": "SP01",
+        "Ten": "Banh",
+        "NhomSP": "An",
+        "Gia": 10000
+    },
+    {
+        "MaSP": "SP02",
+        "Ten": "Sua",
+        "NhomSP": "Uong",
+        "Gia": 20000
+    }
+]
